@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-style: none;
+}
+
+html, body{
+    font-size: 62.5%;
+    height: 100%;
+}
+
+:root{
+    --primary_color: #2999AD ;
+    --secondary_color: #6E3FAC;
+    --third_color: #41E975;
+    --spacing: 39px;
+    --section_gap_spacing: 160px;
+    --border8: 8px;
+    --border24: 24px;
+    --button_padding: 35px 16px;
+    --ask_text_padding: 8px 5px;
+    --ff: "Inter", sans-serif;
+    --p: 400 1.6rem var(--ff);
+    --h1: 700 6.4rem var(--ff);
+    --h2: 800 3.2rem var(--ff);
+    --ask: 600 1.6rem var(--ff);
+    --btext: 700 2rem var(--ff);
+
+
+}
